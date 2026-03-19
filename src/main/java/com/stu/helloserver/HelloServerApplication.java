@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class HelloSeverApplication {
+public class HelloServerApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(HelloSeverApplication.class, args);
+        SpringApplication.run(HelloServerApplication.class, args);
     }
 
 }
